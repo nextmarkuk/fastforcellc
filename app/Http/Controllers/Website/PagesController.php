@@ -13,6 +13,9 @@ class PagesController extends Controller
     public function services() {
         return view('website.services');
     }
+    public function global_va() {
+        return view('website.services.global-va-services');
+    }
     public function how_it_works() {
         return view('website.how-it-works');
     }
