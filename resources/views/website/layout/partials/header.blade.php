@@ -18,14 +18,17 @@
                                 <li class="nav-item @if(request()->routeIs('website.home')) active @endif">
                                     <a class="page-scroll" href="{{ route('website.home') }}">Home</a>
                                 </li>
+                                <li class="nav-item @if(request()->routeIs('website.about')) active @endif">
+                                    <a class="page-scroll" href="{{ route('website.about') }}">About</a>
+                                </li>
                                 <li class="nav-item @if(request()->routeIs('website.services')) active @endif">
                                     <a class="page-scroll" href="{{ route('website.services') }}">Services</a>
                                 </li>
                                 <li class="nav-item @if(request()->routeIs('website.how-it-works')) active @endif">
                                     <a class="page-scroll" href="{{ route('website.how-it-works') }}">How it works?</a>
                                 </li>
-                                <li class="nav-item">
-                                    <a class="page-scroll" href="">Blog</a>
+                                <li class="nav-item @if(request()->routeIs('website.blog')) active @endif">
+                                    <a class="page-scroll" href="{{ route('website.blog') }}">Blog</a>
                                 </li>
                             </ul>
                         </div>
