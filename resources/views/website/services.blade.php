@@ -24,7 +24,7 @@
                             </div>
                             <p class="color-white">Efficient virtual assistant services that help businesses around the world manage tasks and boost productivity.</p>
                         </div>
-                        <a class="see-more" href="">See More</a>
+                        <a class="see-more" href="{{ route('website.global-va') }}">See More</a>
                     </div>
                 </div>
                 <div class="col-lg-6">
@@ -36,7 +36,7 @@
                             </div>
                             <p class="color-white">Friendly and reliable customer support that answers questions, resolves issues, and keeps clients happy.</p>
                         </div>
-                        <a class="see-more" href="">See More</a>
+                        <a class="see-more" href="{{ route('website.customer-support') }}">See More</a>
                     </div>
                 </div>
                 <div class="col-lg-6">
@@ -48,7 +48,7 @@
                             </div>
                             <p class="color-white">Organized data services that help you store, clean, and analyze important information effectively.</p>
                         </div>
-                        <a class="see-more" href="">See More</a>
+                        <a class="see-more" href="{{ route('website.data-management') }}">See More</a>
                     </div>
                 </div>
                 <div class="col-lg-6">
@@ -60,7 +60,7 @@
                             </div>
                             <p class="color-white">Fast and reliable tech support that keeps your systems running smoothly and resolves technical issues quickly.</p>
                         </div>
-                        <a class="see-more" href="">See More</a>
+                        <a class="see-more" href="{{ route('website.technical-support') }}">See More</a>
                     </div>
                 </div>
                 <div class="col-lg-6">
@@ -72,7 +72,7 @@
                             </div>
                             <p class="color-white">Hassle-free scheduling that keeps your meetings organized and your time maximized</p>
                         </div>
-                        <a class="see-more" href="">See More</a>
+                        <a class="see-more" href="{{ route('website.calendar-management') }}">See More</a>
                     </div>
                 </div>
                 <div class="col-lg-6">
@@ -84,7 +84,7 @@
                             </div>
                             <p class="color-white">Expert social media handling that increases brand visibility, engages followers, and grows your online presence</p>
                         </div>
-                        <a class="see-more" href="" >See More</a>
+                        <a class="see-more" href="{{ route('website.social-media-management') }}" >See More</a>
                     </div>
                 </div>
                 <div class="col-lg-6">
@@ -96,7 +96,7 @@
                             </div>
                             <p class="color-white">Targeted lead generation strategies that help you find and connect with potential customers.</p>
                         </div>
-                        <a class="see-more" href="">See More</a>
+                        <a class="see-more" href="{{ route('website.lead-generation') }}">See More</a>
                     </div>
                 </div>
                 <div class="col-lg-6">
@@ -108,7 +108,7 @@
                             </div>
                             <p class="color-white">Efficient email management to sort, prioritize, and respond to your emails, saving you time.</p>
                         </div>
-                        <a class="see-more" href="">See More</a>
+                        <a class="see-more" href="{{ route('website.email-management') }}">See More</a>
                     </div>
                 </div>
                 <div class="col-lg-6">
@@ -120,7 +120,7 @@
                             </div>
                             <p class="color-white">High-quality content creation that drives traffic and engages your audience across different platforms.</p>
                         </div>
-                        <a class="see-more" href="">See More</a>
+                        <a class="see-more" href="{{ route('website.content-creation') }}">See More</a>
                     </div>
                 </div>
                 <div class="col-lg-6">
@@ -132,7 +132,7 @@
                             </div>
                             <p class="color-white">In-depth market research that provides insights into industry trends, competitors, and customer needs.</p>
                         </div>
-                        <a class="see-more" href="">See More</a>
+                        <a class="see-more" href="{{ route('website.market-research') }}">See More</a>
                     </div>
                 </div>
                 <div class="col-lg-6">
@@ -144,7 +144,7 @@
                             </div>
                             <p class="color-white">Complete e-commerce support, including product listings, order management, and customer service, to grow your online store.</p>
                         </div>
-                        <a class="see-more" href="">See More</a>
+                        <a class="see-more" href="{{ route('website.ecommerce-solutions') }}">See More</a>
                     </div>
                 </div>
                 <div class="col-lg-6">
@@ -156,7 +156,7 @@
                             </div>
                             <p class="color-white">Business-to-business services that streamline operations and improve partnerships to drive growth.</p>
                         </div>
-                        <a class="see-more" href="">See More</a>
+                        <a class="see-more" href="{{ route('website.b2b-solutions') }}">See More</a>
                     </div>
                 </div>
 

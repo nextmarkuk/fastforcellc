@@ -1907,7 +1907,7 @@ padding: 0px 10px; }
       transform: translateY(-50%);
   }
  .sub_title {
-    position: absolute;
+    /* position: absolute; */
     left: 20px;
     color: #a272c4 !important;
     font-size: 20px;
