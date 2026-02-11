@@ -1782,6 +1782,21 @@ padding: 0px 10px; }
     .how-hero-section {
         height: 350px;
     }
+     .testimonial_active {
+          width: 100%;
+          overflow: hidden;
+      }
+
+      .testimonial_active .slick-slide {
+          height: auto !important;
+      }
+
+      .testimonial_active .slick-track {
+          display: flex !important;
+      }
+      .slick-list {
+          width: 100% !important;
+      }
 }
 @media (max-width: 768px) {
     .cover {
@@ -1833,6 +1848,21 @@ padding: 0px 10px; }
         bottom: -25px !important;
         left: 0px !important;
     }
+     .testimonial_active {
+          width: 100%;
+          overflow: hidden;
+      }
+
+      .testimonial_active .slick-slide {
+          height: auto !important;
+      }
+
+      .testimonial_active .slick-track {
+          display: flex !important;
+      }
+      .slick-list {
+          width: 100% !important;
+      }
 }
 
 .item-bubble {
@@ -1912,3 +1942,4 @@ padding: 0px 10px; }
     color: #a272c4 !important;
     font-size: 20px;
  }
+
