@@ -469,7 +469,11 @@ p {
     @media (max-width: 767px) {
       .sticky .navbar {
         position: absolute;
-        padding: 15px; } }
+        padding: 27px;
+        width: 67%;
+        background-color: #080216;
+        border-bottom: solid 1px #a574c7; }
+       }
 
 .navbar {
   padding: 0;
